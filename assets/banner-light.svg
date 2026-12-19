@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 212" width="880" height="212" role="img" aria-label="Zhuoyang Wu — Embodied AI &amp; Data Systems">
+  <defs>
+    <pattern id="grid-l" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#d4d4d8" stroke-width="0.75" stroke-dasharray="3 2" opacity="0.55" />
+    </pattern>
+    <radialGradient id="fade-l" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+    <mask id="grid-mask-l">
+      <rect width="880" height="212" fill="url(#fade-l)" />
+    </mask>
+    <linearGradient id="accent-l" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="55%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#10b981" />
+    </linearGradient>
+    <linearGradient id="glow-l" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.10" />
+      <stop offset="55%" stop-color="#a78bfa" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.08" />
+    </linearGradient>
+    <linearGradient id="vbar-l" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#8b5cf6" />
+    </linearGradient>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="878.5" height="210.5" rx="14" fill="#ffffff" stroke="#e4e4e7" stroke-width="1.2" />
+  <rect x="0.75" y="0.75" width="878.5" height="210.5" rx="14" fill="url(#glow-l)" />
+  <rect x="1" y="1" width="878" height="210" rx="14" fill="url(#grid-l)" mask="url(#grid-mask-l)" />
+
+  <rect x="36" y="1" width="128" height="2.2" rx="1.1" fill="url(#accent-l)" />
+  <rect x="36" y="40" width="3" height="26" rx="1.5" fill="url(#vbar-l)" />
+
+  <text x="50" y="62" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="650" letter-spacing="-0.02em" fill="#09090b">
+    Zhuoyang Wu<tspan dx="10" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, sans-serif" font-size="17" font-weight="400" letter-spacing="0" fill="#71717a">/ 吴卓阳</tspan>
+  </text>
+
+  <g transform="translate(674, 40)">
+    <rect x="0" y="0" width="170" height="26" rx="13" fill="#fafafa" stroke="#e4e4e7" stroke-width="1" />
+    <circle cx="15" cy="13" r="3.5" fill="#10b981" />
+    <text x="27" y="17" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, monospace" font-size="11" fill="#52525b">Shenzhen · SYSU '27</text>
+  </g>
+
+  <text x="36" y="94" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, monospace" font-size="13" fill="#3f3f46">
+    Algorithm Intern @ DexGEM Lab  ·  Embodied AI &amp; Multimodal Data Systems
+  </text>
+
+  <text x="36" y="121" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#71717a">
+    Dexterous manipulation (VLA / ACT / π0.5 / Isaac Lab), multimodal deduplication, and AI agents.
+  </text>
+
+  <g transform="translate(36, 146)" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, monospace" font-size="11.5" fill="#3f3f46">
+    <rect x="0" y="0" width="98" height="26" rx="6" fill="#fafafa" stroke="#e4e4e7" />
+    <text x="49" y="17" text-anchor="middle">Embodied AI</text>
+
+    <rect x="108" y="0" width="92" height="26" rx="6" fill="#fafafa" stroke="#e4e4e7" />
+    <text x="154" y="17" text-anchor="middle">VLA &amp; Sim</text>
+
+    <rect x="210" y="0" width="98" height="26" rx="6" fill="#fafafa" stroke="#e4e4e7" />
+    <text x="259" y="17" text-anchor="middle">Data Dedup</text>
+
+    <rect x="318" y="0" width="90" height="26" rx="6" fill="#fafafa" stroke="#e4e4e7" />
+    <text x="363" y="17" text-anchor="middle">AI Agents</text>
+  </g>
+
+  <text x="844" y="168" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, monospace" font-size="11" font-style="italic" fill="#a1a1aa">
+    "Do work that matters."
+  </text>
+</svg>
