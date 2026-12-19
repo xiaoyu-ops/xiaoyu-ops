@@ -37,7 +37,7 @@ Currently an **Algorithm Engineer Intern @ [DexGEM Lab](https://dex-gem.ai/)**, 
     <td width="50%" valign="top">
       <strong>Rare TTP Mining @ Sangfor</strong> &nbsp;·&nbsp; <a href="https://blog.xiaoyu666.cyou/projects/sangfor/">Write-up ↗</a><br />
       <sub>Incremental Clustering for Endpoint Security</sub><br /><br />
-      Semantic + behavior-graph incremental clustering pipeline handling growth-event deduplication and centroid updates — compressing 10k+ raw security alerts into ~680 review candidates (&gt;70% precision).<br /><br />
+      Semantic + behavior-graph incremental clustering pipeline handling growth-event deduplication and centroid updates — compressing 10,000 raw security alerts into 680 review candidates (~93% manual triage reduction).<br /><br />
       <code>Python</code> <code>Graph Clustering</code> <code>Security AI</code>
     </td>
   </tr>
